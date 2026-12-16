@@ -43,8 +43,8 @@ Practicum2
 
 ## Видео
 
-- [baseline](logs/baseline/baseline.mp4)
-- [num_envs_2048](logs/num_envs_2048/num_envs_2048.mp4)
-- [box_target_strong](logs/box_target_strong/box_target_strong.mp4)
-- [qpos_strong](logs/qpos_strong/qpos_strong.mp4)
-- [box_target_zero](logs/box_target_zero/box_target_zero.mp4)
+- [baseline](PhysicalAI_main/logs/baseline/baseline.mp4)
+- [num_envs_2048](PhysicalAI_main/logs/num_envs_2048/num_envs_2048.mp4)
+- [box_target_strong](PhysicalAI_main/logs/box_target_strong/box_target_strong.mp4)
+- [qpos_strong](PhysicalAI_main/logs/qpos_strong/qpos_strong.mp4)
+- [box_target_zero](PhysicalAI_main/logs/box_target_zero/box_target_zero.mp4)
